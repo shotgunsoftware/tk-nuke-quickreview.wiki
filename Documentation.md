@@ -1,0 +1,34 @@
+This App adds a custom node to Nuke. The node is called Quick Review and lets you quickly send renders to review. You can create a Quick Dailies Node via the Shotgun Node Menu:
+
+<center>
+![Snapshot](images/node.png) 
+</center>
+
+You simply attach the node to any part of the Nuke graph that you want to inspect and
+send to review:
+
+<center>
+![Snapshot](images/node_graph.png) 
+</center>
+
+If you click on the node, the following, very simple UI appears:
+
+<center>
+![Snapshot](images/node_details.png) 
+</center>
+
+Clicking the button will launch a dialog asking you for comments and to type in a name.
+The name is auto-populated with the current work file name if this is available:
+
+<center>
+![Snapshot](images/dialog.png) 
+</center>
+
+Once you click "ok", the App will generate a Quicktime with a slate and burn-ins and 
+create a corresponding Version in Shotgun. 
+
+<center>
+![Snapshot](images/slate.png)
+![Snapshot](images/burnins.png) 
+</center>
+
