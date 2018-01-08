@@ -3,6 +3,8 @@ You can create a Quick Dailies Node via the Shotgun Node Menu. You simply attach
 graph that you want to inspect and send to review:
 
 
+![](images/node.png)
+
 <center>
 ![Snapshot](images/nuke_ui.png) 
 </center>
