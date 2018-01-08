@@ -13,15 +13,18 @@ The following items can be controlled:
 - The frame range to be submitted can be adjusted.
 - The cretaed Version can be added to a playlist. A dropdown with recent playlist are being displayed.
 
-
+Once you press the Upload button, a quicktime will be generated in nuke and then uploaded to Shotgun. Once uploaded, the following screen will be shown, allowing you to either show the Version in the Built-in Shotgun Panel in Nuke or in the web overlay player: 
 
 ![Snapshot](images/success.png) 
 
-The App will generate a Quicktime with a slate and burn-ins and 
-create a corresponding Version in Shotgun. 
+## Burnins and slate
+
+By default, the app will generate a Quicktime with a slate and burn-ins:
 
 ![Snapshot](images/slate.png)
-
 ![Snapshot](images/burnins.png) 
 
+## Customization
+
+Most aspects of the review submission can be adjusted using hooks. Documentation can be found [here](http://developer.shotgunsoftware.com/tk-nuke-quickreview)
 
