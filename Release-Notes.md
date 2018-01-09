@@ -6,8 +6,6 @@ Welcome to the release notes for this App. Below you will find an overview of al
 Initial version.
 
 
-# v0.0.0
-Placeholder
 
 
 
