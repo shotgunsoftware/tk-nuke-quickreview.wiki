@@ -4,9 +4,7 @@ The Quickreview app makes it easy to submit Nuke renders for review in Shotgun. 
 
 You get presented with the following UI, allowing you control how your Version is created in Shotgun:
 
-| ![Submit UI](images/submit.png) | ![Success dialog](images/success.png) |
-| ------------------------------- | ------------------------------------- |
-| Version submission dialog.      | Success and next steps dialog.        |
+![Submit UI](images/submit.png)
 
 The following items can be controlled:
 
