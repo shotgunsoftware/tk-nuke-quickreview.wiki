@@ -1,5 +1,10 @@
 Welcome to the release notes for this App. Below you will find an overview of all the changes we did for each release. We try to be as detailed as possible and include all bugs we have fixed, features we have added and things that may have changed. If you have questions about a particular release, don't hesitate to contact our support team!
 
+# v1.0.2
+**2018-Feb-12**
+
+Fixes an issue with playlist status not working on modern sites.
+
 # v1.0.1
 **2018-Jan-09**
 
@@ -9,6 +14,8 @@ Fixed issues with hook imports
 **2018-Jan-09**
 
 Initial version.
+
+
 
 
 
